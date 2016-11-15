@@ -1,5 +1,3 @@
-# How to setup
-
 Clone the git repository on your local desktop
 
     git clone https://git.nathanaelcherrier.com/mindsers/nodejs-sampleproject.git {PROJECTNAME}
